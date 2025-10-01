@@ -139,6 +139,10 @@ Nginx/Apache 等生产环境请配置重写规则，将 /{name} 转发为 /index
 - XSS 防护：渲染时对内容进行 htmlspecialchars 转义
 - 缓存控制：Cache-Control: no-store
 
+## Vercel一键部署:
+
+https://github.com/ZSCGR/WebNotepad/
+
 ## 常见问题（FAQ）
 
 1) 没有重写规则时如何访问？
