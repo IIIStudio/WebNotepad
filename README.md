@@ -29,11 +29,12 @@
 ## 目录结构与依赖
 
 - WebNotepad/
-  - index.php（主程序）
+  - index.php（主程序）*
   - README.md（说明）
-  - _tmp/（笔记存储目录，需手动创建，可放在更安全的位置）
-  - prohibited_suffixes.json（禁止后缀清单，需手动创建）
+  - _tmp/.htaccess（笔记存储目录，需手动创建，可放在更安全的位置）**不要忘记.htaccess** *
+  - prohibited_suffixes.json（禁止后缀清单，需手动创建）*
   - img/（可选，界面使用的图片资源）
+  - .htaccess **不要忘记.htaccess** *
 
 外部前端依赖（通过 CDN 引入，无需本地安装）：
 - CryptoJS (AES)：https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js
@@ -77,6 +78,11 @@ Nginx/Apache 等生产环境请配置重写规则，将 /{name} 转发为 /index
     }
 
 ```
+## Vercel一键部署: 
+
+嗯别人做的。
+
+https://github.com/ZSCGR/WebNotepad/
 
 ## 使用说明
 
@@ -138,10 +144,6 @@ Nginx/Apache 等生产环境请配置重写规则，将 /{name} 转发为 /index
 - 并发写入：采取文件锁（flock）
 - XSS 防护：渲染时对内容进行 htmlspecialchars 转义
 - 缓存控制：Cache-Control: no-store
-
-## Vercel一键部署:
-
-https://github.com/ZSCGR/WebNotepad/
 
 ## 常见问题（FAQ）
 
